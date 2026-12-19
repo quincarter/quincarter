@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="420" viewBox="0 0 600 420" role="img" aria-label="1523 contributions over the last 31 days">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="420" viewBox="0 0 600 420" role="img" aria-label="1496 contributions over the last 31 days">
 <defs>
 <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
 <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#4fbcff"/></linearGradient>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<path id="line" d="M56.0 183.7 C61.7 201.4 67.5 237.0 73.2 237.0 C78.9 237.0 84.7 188.7 90.4 188.7 C96.1 188.7 101.9 188.7 107.6 188.7 C113.3 188.7 119.1 257.3 124.8 270.0 C130.5 282.7 136.3 282.7 142.0 282.7 C147.7 282.7 153.5 267.5 159.2 267.5 C164.9 267.5 170.7 270.0 176.4 270.0 C182.1 270.0 187.9 234.5 193.6 234.5 C199.3 234.5 205.1 313.2 210.8 320.8 C216.5 328.4 222.3 328.4 228.0 328.4 C233.7 328.4 239.5 275.1 245.2 264.9 C250.9 254.8 256.7 254.8 262.4 254.8 C268.1 254.8 273.9 275.1 279.6 275.1 C285.3 275.1 291.1 258.6 296.8 237.0 C302.5 215.4 308.3 145.6 314.0 145.6 C319.7 145.6 325.5 224.3 331.2 224.3 C336.9 224.3 342.7 188.7 348.4 188.7 C354.1 188.7 359.9 234.5 365.6 234.5 C371.3 234.5 377.1 125.2 382.8 125.2 C388.5 125.2 394.3 156.6 400.0 168.4 C405.7 180.3 411.5 196.4 417.2 196.4 C422.9 196.4 428.7 143.0 434.4 143.0 C440.1 143.0 445.9 272.6 451.6 272.6 C457.3 272.6 463.1 231.9 468.8 231.9 C474.5 231.9 480.3 262.0 486.0 275.1 C491.7 288.2 497.5 310.7 503.2 310.7 C508.9 310.7 514.7 264.9 520.4 264.9 C526.1 264.9 531.9 308.1 537.6 308.1 C543.3 308.1 549.1 183.7 554.8 183.7 C560.5 183.7 566.3 287.0 572.0 338.6"/>
+<path id="line" d="M56.0 237.0 C61.7 220.9 67.5 188.7 73.2 188.7 C78.9 188.7 84.7 188.7 90.4 188.7 C96.1 188.7 101.9 257.3 107.6 270.0 C113.3 282.7 119.1 282.7 124.8 282.7 C130.5 282.7 136.3 267.5 142.0 267.5 C147.7 267.5 153.5 270.0 159.2 270.0 C164.9 270.0 170.7 234.5 176.4 234.5 C182.1 234.5 187.9 313.2 193.6 320.8 C199.3 328.4 205.1 328.4 210.8 328.4 C216.5 328.4 222.3 275.1 228.0 264.9 C233.7 254.8 239.5 254.8 245.2 254.8 C250.9 254.8 256.7 275.1 262.4 275.1 C268.1 275.1 273.9 258.6 279.6 237.0 C285.3 215.4 291.1 145.6 296.8 145.6 C302.5 145.6 308.3 224.3 314.0 224.3 C319.7 224.3 325.5 188.7 331.2 188.7 C336.9 188.7 342.7 234.5 348.4 234.5 C354.1 234.5 359.9 125.2 365.6 125.2 C371.3 125.2 377.1 156.6 382.8 168.4 C388.5 180.3 394.3 196.4 400.0 196.4 C405.7 196.4 411.5 143.0 417.2 143.0 C422.9 143.0 428.7 272.6 434.4 272.6 C440.1 272.6 445.9 231.9 451.6 231.9 C457.3 231.9 463.1 262.0 468.8 275.1 C474.5 288.2 480.3 310.7 486.0 310.7 C491.7 310.7 497.5 264.9 503.2 264.9 C508.9 264.9 514.7 308.1 520.4 308.1 C526.1 308.1 531.9 188.7 537.6 188.7 C543.3 188.7 549.1 201.4 554.8 229.4 C560.5 257.3 566.3 314.0 572.0 356.4"/>
 </defs>
 <style>text{font-family:'JetBrains Mono','IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.4s ease-out forwards}.rise{opacity:0;animation:rise .8s ease-out 1.6s forwards}@keyframes draw{to{stroke-dashoffset:0}}@keyframes rise{to{opacity:1}}</style>
 <rect width="600" height="420" rx="8" fill="#050810"/>
 <text x="56" y="48" font-size="28" letter-spacing="2" fill="#fef3c7">commit signals</text>
-<text x="56" y="78" font-size="15" letter-spacing="2" fill="#a5b4cf">LAST 31 DAYS · NOV 18 → DEC 18</text>
-<text x="572" y="48" font-size="30" text-anchor="end" fill="#fef3c7">1523</text>
+<text x="56" y="78" font-size="15" letter-spacing="2" fill="#a5b4cf">LAST 31 DAYS · NOV 19 → DEC 19</text>
+<text x="572" y="48" font-size="30" text-anchor="end" fill="#fef3c7">1496</text>
 <text x="572" y="78" font-size="15" letter-spacing="2" text-anchor="end" fill="#a5b4cf">PEAK 94/DAY</text>
 <line x1="56" y1="364.0" x2="572" y2="364.0" stroke="#1a2a4a"/>
 <text x="44" y="369.6" font-size="16" text-anchor="end" fill="#a5b4cf">0</text>
@@ -21,44 +21,44 @@
 <text x="44" y="179.1" font-size="16" text-anchor="end" fill="#a5b4cf">75</text>
 <line x1="56" y1="110.0" x2="572" y2="110.0" stroke="#0e1a30"/>
 <text x="44" y="115.6" font-size="16" text-anchor="end" fill="#a5b4cf">100</text>
-<text x="56.0" y="396.0" font-size="16" text-anchor="start" fill="#a5b4cf">Nov 18</text>
-<text x="228.0" y="396.0" font-size="16" text-anchor="middle" fill="#a5b4cf">Nov 28</text>
-<text x="400.0" y="396.0" font-size="16" text-anchor="middle" fill="#a5b4cf">Dec 8</text>
-<text x="572.0" y="396.0" font-size="16" text-anchor="end" fill="#a5b4cf">Dec 18</text>
-<path d="M56.0 183.7 C61.7 201.4 67.5 237.0 73.2 237.0 C78.9 237.0 84.7 188.7 90.4 188.7 C96.1 188.7 101.9 188.7 107.6 188.7 C113.3 188.7 119.1 257.3 124.8 270.0 C130.5 282.7 136.3 282.7 142.0 282.7 C147.7 282.7 153.5 267.5 159.2 267.5 C164.9 267.5 170.7 270.0 176.4 270.0 C182.1 270.0 187.9 234.5 193.6 234.5 C199.3 234.5 205.1 313.2 210.8 320.8 C216.5 328.4 222.3 328.4 228.0 328.4 C233.7 328.4 239.5 275.1 245.2 264.9 C250.9 254.8 256.7 254.8 262.4 254.8 C268.1 254.8 273.9 275.1 279.6 275.1 C285.3 275.1 291.1 258.6 296.8 237.0 C302.5 215.4 308.3 145.6 314.0 145.6 C319.7 145.6 325.5 224.3 331.2 224.3 C336.9 224.3 342.7 188.7 348.4 188.7 C354.1 188.7 359.9 234.5 365.6 234.5 C371.3 234.5 377.1 125.2 382.8 125.2 C388.5 125.2 394.3 156.6 400.0 168.4 C405.7 180.3 411.5 196.4 417.2 196.4 C422.9 196.4 428.7 143.0 434.4 143.0 C440.1 143.0 445.9 272.6 451.6 272.6 C457.3 272.6 463.1 231.9 468.8 231.9 C474.5 231.9 480.3 262.0 486.0 275.1 C491.7 288.2 497.5 310.7 503.2 310.7 C508.9 310.7 514.7 264.9 520.4 264.9 C526.1 264.9 531.9 308.1 537.6 308.1 C543.3 308.1 549.1 183.7 554.8 183.7 C560.5 183.7 566.3 287.0 572.0 338.6 L572.0 364 L56.0 364 Z" fill="url(#fill)" class="rise"/>
+<text x="56.0" y="396.0" font-size="16" text-anchor="start" fill="#a5b4cf">Nov 19</text>
+<text x="228.0" y="396.0" font-size="16" text-anchor="middle" fill="#a5b4cf">Nov 29</text>
+<text x="400.0" y="396.0" font-size="16" text-anchor="middle" fill="#a5b4cf">Dec 9</text>
+<text x="572.0" y="396.0" font-size="16" text-anchor="end" fill="#a5b4cf">Dec 19</text>
+<path d="M56.0 237.0 C61.7 220.9 67.5 188.7 73.2 188.7 C78.9 188.7 84.7 188.7 90.4 188.7 C96.1 188.7 101.9 257.3 107.6 270.0 C113.3 282.7 119.1 282.7 124.8 282.7 C130.5 282.7 136.3 267.5 142.0 267.5 C147.7 267.5 153.5 270.0 159.2 270.0 C164.9 270.0 170.7 234.5 176.4 234.5 C182.1 234.5 187.9 313.2 193.6 320.8 C199.3 328.4 205.1 328.4 210.8 328.4 C216.5 328.4 222.3 275.1 228.0 264.9 C233.7 254.8 239.5 254.8 245.2 254.8 C250.9 254.8 256.7 275.1 262.4 275.1 C268.1 275.1 273.9 258.6 279.6 237.0 C285.3 215.4 291.1 145.6 296.8 145.6 C302.5 145.6 308.3 224.3 314.0 224.3 C319.7 224.3 325.5 188.7 331.2 188.7 C336.9 188.7 342.7 234.5 348.4 234.5 C354.1 234.5 359.9 125.2 365.6 125.2 C371.3 125.2 377.1 156.6 382.8 168.4 C388.5 180.3 394.3 196.4 400.0 196.4 C405.7 196.4 411.5 143.0 417.2 143.0 C422.9 143.0 428.7 272.6 434.4 272.6 C440.1 272.6 445.9 231.9 451.6 231.9 C457.3 231.9 463.1 262.0 468.8 275.1 C474.5 288.2 480.3 310.7 486.0 310.7 C491.7 310.7 497.5 264.9 503.2 264.9 C508.9 264.9 514.7 308.1 520.4 308.1 C526.1 308.1 531.9 188.7 537.6 188.7 C543.3 188.7 549.1 201.4 554.8 229.4 C560.5 257.3 566.3 314.0 572.0 356.4 L572.0 364 L56.0 364 Z" fill="url(#fill)" class="rise"/>
 <use href="#line" xlink:href="#line" fill="none" stroke="url(#stroke)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" filter="url(#glow)"/>
 <g class="rise">
-<circle cx="56.0" cy="183.7" r="5" fill="#4fbcff"/>
-<circle cx="73.2" cy="237.0" r="5" fill="#4fbcff"/>
+<circle cx="56.0" cy="237.0" r="5" fill="#4fbcff"/>
+<circle cx="73.2" cy="188.7" r="5" fill="#4fbcff"/>
 <circle cx="90.4" cy="188.7" r="5" fill="#4fbcff"/>
-<circle cx="107.6" cy="188.7" r="5" fill="#4fbcff"/>
-<circle cx="124.8" cy="270.0" r="5" fill="#4fbcff"/>
-<circle cx="142.0" cy="282.7" r="5" fill="#4fbcff"/>
-<circle cx="159.2" cy="267.5" r="5" fill="#4fbcff"/>
-<circle cx="176.4" cy="270.0" r="5" fill="#4fbcff"/>
-<circle cx="193.6" cy="234.5" r="5" fill="#4fbcff"/>
-<circle cx="210.8" cy="320.8" r="5" fill="#4fbcff"/>
-<circle cx="228.0" cy="328.4" r="5" fill="#4fbcff"/>
-<circle cx="245.2" cy="264.9" r="5" fill="#4fbcff"/>
-<circle cx="262.4" cy="254.8" r="5" fill="#4fbcff"/>
-<circle cx="279.6" cy="275.1" r="5" fill="#4fbcff"/>
-<circle cx="296.8" cy="237.0" r="5" fill="#4fbcff"/>
-<circle cx="314.0" cy="145.6" r="5" fill="#4fbcff"/>
-<circle cx="331.2" cy="224.3" r="5" fill="#4fbcff"/>
-<circle cx="348.4" cy="188.7" r="5" fill="#4fbcff"/>
-<circle cx="365.6" cy="234.5" r="5" fill="#4fbcff"/>
-<circle cx="382.8" cy="125.2" r="5" fill="#fef3c7"/>
-<circle cx="400.0" cy="168.4" r="5" fill="#4fbcff"/>
-<circle cx="417.2" cy="196.4" r="5" fill="#4fbcff"/>
-<circle cx="434.4" cy="143.0" r="5" fill="#4fbcff"/>
-<circle cx="451.6" cy="272.6" r="5" fill="#4fbcff"/>
-<circle cx="468.8" cy="231.9" r="5" fill="#4fbcff"/>
-<circle cx="486.0" cy="275.1" r="5" fill="#4fbcff"/>
-<circle cx="503.2" cy="310.7" r="5" fill="#4fbcff"/>
-<circle cx="520.4" cy="264.9" r="5" fill="#4fbcff"/>
-<circle cx="537.6" cy="308.1" r="5" fill="#4fbcff"/>
-<circle cx="554.8" cy="183.7" r="5" fill="#4fbcff"/>
-<circle cx="572.0" cy="338.6" r="5" fill="#4fbcff"/>
+<circle cx="107.6" cy="270.0" r="5" fill="#4fbcff"/>
+<circle cx="124.8" cy="282.7" r="5" fill="#4fbcff"/>
+<circle cx="142.0" cy="267.5" r="5" fill="#4fbcff"/>
+<circle cx="159.2" cy="270.0" r="5" fill="#4fbcff"/>
+<circle cx="176.4" cy="234.5" r="5" fill="#4fbcff"/>
+<circle cx="193.6" cy="320.8" r="5" fill="#4fbcff"/>
+<circle cx="210.8" cy="328.4" r="5" fill="#4fbcff"/>
+<circle cx="228.0" cy="264.9" r="5" fill="#4fbcff"/>
+<circle cx="245.2" cy="254.8" r="5" fill="#4fbcff"/>
+<circle cx="262.4" cy="275.1" r="5" fill="#4fbcff"/>
+<circle cx="279.6" cy="237.0" r="5" fill="#4fbcff"/>
+<circle cx="296.8" cy="145.6" r="5" fill="#4fbcff"/>
+<circle cx="314.0" cy="224.3" r="5" fill="#4fbcff"/>
+<circle cx="331.2" cy="188.7" r="5" fill="#4fbcff"/>
+<circle cx="348.4" cy="234.5" r="5" fill="#4fbcff"/>
+<circle cx="365.6" cy="125.2" r="5" fill="#fef3c7"/>
+<circle cx="382.8" cy="168.4" r="5" fill="#4fbcff"/>
+<circle cx="400.0" cy="196.4" r="5" fill="#4fbcff"/>
+<circle cx="417.2" cy="143.0" r="5" fill="#4fbcff"/>
+<circle cx="434.4" cy="272.6" r="5" fill="#4fbcff"/>
+<circle cx="451.6" cy="231.9" r="5" fill="#4fbcff"/>
+<circle cx="468.8" cy="275.1" r="5" fill="#4fbcff"/>
+<circle cx="486.0" cy="310.7" r="5" fill="#4fbcff"/>
+<circle cx="503.2" cy="264.9" r="5" fill="#4fbcff"/>
+<circle cx="520.4" cy="308.1" r="5" fill="#4fbcff"/>
+<circle cx="537.6" cy="188.7" r="5" fill="#4fbcff"/>
+<circle cx="554.8" cy="229.4" r="5" fill="#4fbcff"/>
+<circle cx="572.0" cy="356.4" r="5" fill="#4fbcff"/>
 </g>
 <circle r="6" fill="#7ddbff" filter="url(#glow)" opacity="0"><animateMotion dur="6s" begin="2.4s" repeatCount="indefinite"><mpath href="#line" xlink:href="#line"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="6s" begin="2.4s" repeatCount="indefinite"/></circle>
 </svg>
